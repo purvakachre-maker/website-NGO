@@ -1,0 +1,82 @@
+<%- include('navbar') %>
+
+<!-- HERO + DONATION FORM -->
+<section class="donate-hero">
+    <div class="donate-hero-container">
+
+        <!-- LEFT CONTENT -->
+        <div class="donate-left">
+            <h1>Choose To Make A <span>Difference</span> Today!</h1>
+            <p>Every meal you sponsor helps a child study better and live healthier.</p>
+        </div>
+
+        <!-- RIGHT DONATION CARD -->
+        <form action="/donation" method="POST" class="donate-card">
+
+            <div class="donate-tabs">
+                <button class="active">Indian</button>
+                <button>Foreign</button>
+            </div>
+
+            <div class="donate-frequency">
+                <button class="active">Give Once</button>
+                <button>Give Monthly</button>
+            </div>
+
+            <p class="small-text">Please select your donation amount <br> (*1 Meal = ₹25)</p>
+
+            <div class="amount-grid">
+                <button>₹50000</button>
+                <button>₹25000</button>
+                <button>₹10000</button>
+                <button>₹5000</button>
+                <button>₹2500</button>
+                <button>₹1000</button>
+            </div>
+
+            <input type="number" placeholder="Enter amount" class="amount-input">
+
+            <p class="meal-count">You pledge to serve <strong>0</strong> nutritious meals.</p>
+
+
+
+
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="phone" placeholder="Phone Number" required>
+            <input type="number" name="amount" placeholder="Amount" required>
+
+            placeholder="Enter amount" required>
+
+
+
+
+
+
+           <button type="submit" class="donate-btn">Proceed to Donate</button>
+
+
+            <p class="tax-note">✔ Donations are tax exempted under 80G</p>
+        </form>
+
+    </div>
+</section>
+
+<!-- STATS SECTION -->
+<section class="donate-stats">
+    <h2>Online Donations To Empower Hope In India</h2>
+
+    <div class="stats-grid">
+        <div class="stat-box">
+            <h3>20,030,824+</h3>
+            <p>Cumulative Meals Served</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>16,439+</h3>
+            <p>Beneficiaries Fed Daily</p>
+        </div>
+    </div>
+</section>
+
+<%- include('footer') %>
