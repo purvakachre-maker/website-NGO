@@ -1,10 +1,10 @@
 const mysql = require("mysql2");
 
 const db = mysql.createConnection({
-    host: "localhost",
-    user: "root",
-    password: "root",
-    database: "ngo_db"
+    host: "bzp3aszjuesetg1lqubw-mysql.services.clever-cloud.com",
+    user: "u4gfvcq5z2wdhegh",
+    password: "at3kqYIzSt80hmsBB9ZI",
+    database: "bzp3aszjuesetg1lqubw"
 });
 
 db.connect((err) => {
